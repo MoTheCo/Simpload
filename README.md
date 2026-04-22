@@ -30,6 +30,6 @@ Ein moderner Downloader basierend auf ytdl mit KivyMD UI.
 ## Lizenz
 Dieses Projekt steht unter der GNU Affero General Public License v3.0 (AGPL-3.0-or-later).
 
-Copyright (C) 2026 Adam Moldovan, Simpload
+Copyright (C) 2026 Adam Moldovan & Manfred Schmid, Simpload
 
 Die vollständigen Lizenzbedingungen stehen in der Datei LICENSE.
