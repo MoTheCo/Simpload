@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Simpload</string>
+	<key>CFBundleExecutable</key>
+	<string>Simpload</string>
+	<key>CFBundleIconFile</key>
+	<string>generated-1035c11402c74a968abc0660cfff4a7902a1997ce4b298c3fa304d04ad7b26c9.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>Simpload</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Simpload</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.0.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
